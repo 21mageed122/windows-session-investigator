@@ -1,0 +1,82 @@
+{
+  "sessions": [
+    {
+      "host": "LAB-A",
+      "user": "lab-user",
+      "session": "0x30a",
+      "events": [
+        {
+          "time": "2026-01-01T09:00:01+00:00",
+          "code": 4624,
+          "host": "LAB-A",
+          "record": 1,
+          "session": "0x30a",
+          "user": "lab-user",
+          "kind": "10",
+          "detail": "192.0.2.8"
+        },
+        {
+          "time": "2026-01-01T09:00:03+00:00",
+          "code": 4672,
+          "host": "LAB-A",
+          "record": 3,
+          "session": "0x30a",
+          "user": "lab-user",
+          "kind": "",
+          "detail": "SeBackupPrivilege"
+        },
+        {
+          "time": "2026-01-01T09:00:04+00:00",
+          "code": 4688,
+          "host": "LAB-A",
+          "record": 4,
+          "session": "0x30a",
+          "user": "lab-user",
+          "kind": "",
+          "detail": "C:\\Windows\\System32\\whoami.exe"
+        },
+        {
+          "time": "2026-01-01T09:00:05+00:00",
+          "code": 4634,
+          "host": "LAB-A",
+          "record": 5,
+          "session": "0x30a",
+          "user": "lab-user",
+          "kind": "",
+          "detail": ""
+        }
+      ],
+      "review": true
+    },
+    {
+      "host": "LAB-B",
+      "user": "lab-user",
+      "session": "0x30a",
+      "events": [
+        {
+          "time": "2026-01-01T09:00:02+00:00",
+          "code": 4624,
+          "host": "LAB-B",
+          "record": 2,
+          "session": "0x30a",
+          "user": "lab-user",
+          "kind": "2",
+          "detail": ""
+        }
+      ],
+      "review": false
+    }
+  ],
+  "unmatched": [
+    {
+      "time": "2026-01-01T09:00:06+00:00",
+      "code": 4688,
+      "host": "LAB-A",
+      "record": 6,
+      "session": "0x30a",
+      "user": "lab-user",
+      "kind": "",
+      "detail": "late.exe"
+    }
+  ]
+}
